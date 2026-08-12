@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vineet | Shop & Services</title>
+    <meta name="description" content="Vineet - Professional shop and services. Quality products and expert services.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-theme="light">
+
+    <div class="grain"></div>
+
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#home" class="logo">V<span class="logo-dot">.</span>ineet</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-3d" id="hero3d" aria-hidden="true"></div>
+        <div class="hero-content">
+            <span class="badge">Premium Shop & Services</span>
+            <h1 class="hero-title">VINEET</h1>
+            <p class="hero-sub">Premium quality products &amp; professional services backed by trust, built for you.</p>
+            <div class="hero-cta">
+                <a href="#shop" class="btn btn-solid">Explore Shop</a>
+                <a href="#services" class="btn btn-outline">Our Services</a>
+            </div>
+        </div>
+        <a href="#services" class="scroll-hint"><i class="fas fa-chevron-down"></i></a>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="kicker">What we do</span>
+                <h2>Services</h2>
+                <p>Professional, reliable services delivered with care.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card t3d" data-reveal>
+                    <div class="card-icon"><i class="fas fa-cart-shopping"></i></div>
+                    <h3>Retail Shop</h3>
+                    <p>Premium products at honest prices with a friendly in-store experience.</p>
+                </div>
+                <div class="card t3d" data-reveal>
+                    <div class="card-icon"><i class="fas fa-headset"></i></div>
+                    <h3>Consultation</h3>
+                    <p>Expert guidance to help you pick the right product for your needs.</p>
+                </div>
+                <div class="card t3d" data-reveal>
+                    <div class="card-icon"><i class="fas fa-truck-fast"></i></div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick and safe doorstep delivery, wherever you are.</p>
+                </div>
+                <div class="card t3d" data-reveal>
+                    <div class="card-icon"><i class="fas fa-wrench"></i></div>
+                    <h3>After-Sales Support</h3>
+                    <p>Reliable support after every purchase so you're never stuck.</p>
+                </div>
+                <div class="card t3d" data-reveal>
+                    <div class="card-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Quality Guarantee</h3>
+                    <p>Every item is checked for quality before it reaches your hands.</p>
+                </div>
+                <div class="card t3d" data-reveal>
+                    <div class="card-icon"><i class="fas fa-rotate-left"></i></div>
+                    <h3>Easy Returns</h3>
+                    <p>Simple, hassle-free returns for peace of mind.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHOP -->
+    <section class="section section-alt" id="shop">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="kicker">Featured products</span>
+                <h2>Shop</h2>
+                <p>Handpicked premium products, updated regularly.</p>
+            </div>
+            <div class="grid-3" id="productGrid">
+
+                <div class="card product t3d" data-reveal>
+                    <div class="product-img"><i class="fas fa-headphones"></i></div>
+                    <div class="product-info">
+                        <h3>Premium Headphones</h3>
+                        <p>Crystal-clear sound, all-day comfort.</p>
+                        <div class="product-foot">
+                            <span class="price">₹1,499</span>
+                            <button class="btn btn-mini" data-product="Premium Headphones" data-price="1499"><i class="fas fa-plus"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card product t3d" data-reveal>
+                    <div class="product-img"><i class="fas fa-clock"></i></div>
+                    <div class="product-info">
+                        <h3>Classic Watch</h3>
+                        <p>Timeless style, precision movement.</p>
+                        <div class="product-foot">
+                            <span class="price">₹2,299</span>
+                            <button class="btn btn-mini" data-product="Classic Watch" data-price="2299"><i class="fas fa-plus"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card product t3d" data-reveal>
+                    <div class="product-img"><i class="fas fa-shoe-prints"></i></div>
+                    <div class="product-info">
+                        <h3>Street Sneakers</h3>
+                        <p>Comfort and style, built to last.</p>
+                        <div class="product-foot">
+                            <span class="price">₹1,999</span>
+                            <button class="btn btn-mini" data-product="Street Sneakers" data-price="1999"><i class="fas fa-plus"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card product t3d" data-reveal>
+                    <div class="product-img"><i class="fas fa-bottle-water"></i></div>
+                    <div class="product-info">
+                        <h3>Water Bottle</h3>
+                        <p>Stay hydrated, stay healthy.</p>
+                        <div class="product-foot">
+                            <span class="price">₹499</span>
+                            <button class="btn btn-mini" data-product="Water Bottle" data-price="499"><i class="fas fa-plus"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card product t3d" data-reveal>
+                    <div class="product-img"><i class="fas fa-book"></i></div>
+                    <div class="product-info">
+                        <h3>Notebook Set</h3>
+                        <p>Premium paper, perfect for ideas.</p>
+                        <div class="product-foot">
+                            <span class="price">₹699</span>
+                            <button class="btn btn-mini" data-product="Notebook Set" data-price="699"><i class="fas fa-plus"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card product t3d" data-reveal>
+                    <div class="product-img"><i class="fas fa-lightbulb"></i></div>
+                    <div class="product-info">
+                        <h3>Smart Lamp</h3>
+                        <p>Modern lighting for any room.</p>
+                        <div class="product-foot">
+                            <span class="price">₹1,199</span>
+                            <button class="btn btn-mini" data-product="Smart Lamp" data-price="1199"><i class="fas fa-plus"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-3d" data-reveal>
+                    <div class="cube"><i class="fas fa-gem"></i></div>
+                </div>
+                <div class="about-text" data-reveal>
+                    <span class="kicker">Who we are</span>
+                    <h2>Built on trust.<br>Powered by quality.</h2>
+                    <p>Vineet is a modern shop and services brand focused on one thing — giving you premium quality with honest, professional service. Every product is chosen with care and every service is delivered with pride.</p>
+                    <div class="stats">
+                        <div class="stat"><span class="num">500+</span><span>Happy Customers</span></div>
+                        <div class="stat"><span class="num">100+</span><span>Products</span></div>
+                        <div class="stat"><span class="num">4.9★</span><span>Rating</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="kicker">Get in touch</span>
+                <h2>Contact</h2>
+                <p>Questions or orders? We reply fast.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="card contact-card t3d" data-reveal>
+                    <div class="card-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Email Us</h3>
+                    <p><a href="mailto:iminfinity583@gmail.com">iminfinity583@gmail.com</a></p>
+                </div>
+                <div class="card contact-card t3d" data-reveal>
+                    <div class="card-icon"><i class="fas fa-comments"></i></div>
+                    <h3>Order via Email</h3>
+                    <p>Tell us what you need — we'll confirm your order.</p>
+                </div>
+                <div class="card contact-card t3d" data-reveal>
+                    <div class="card-icon"><i class="fas fa-map-location"></i></div>
+                    <h3>Location</h3>
+                    <p>India · Serving everywhere</p>
+                </div>
+            </div>
+            <div class="cart-bar" id="cartBar">
+                <span id="cartText">Cart: 0 items</span>
+                <i class="fas fa-cart-shopping"></i>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="#home" class="logo">V<span class="logo-dot">.</span>ineet</a>
+                <p>Premium shop &amp; services — bringing you quality, one product at a time.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Vineet. All rights reserved.</p>
+                <p><a href="mailto:iminfinity583@gmail.com">iminfinity583@gmail.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
